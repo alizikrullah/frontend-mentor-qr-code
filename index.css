@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Sangat penting agar padding tidak merusak lebar elemen */
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #D5E1EF;
+
+    /* Ini buat bantalan layar HP */
+    padding: 24px;
+}
+
+.kartu {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    width: 100%; /* Biar mentok ngikutin layar HP */
+    max-width: 320px; /* TAPI, jangan sampai melar lebih dari 320px kalau di PC */
+    padding: 16px 16px 40px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.gambar-qr img {
+    width: 100%; /* Mengambil lebar penuh dari wadah .kartu (dikurangi padding) */
+    border-radius: 10px; /* Opsional: membulatkan gambar QR */
+    display: block;
+}
+
+.isi {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; /* Spesifikasi: Jarak dari Judul ke Deskripsi adalah 16px */
+    text-align: center; /* Menengahkan posisi teks */
+    padding: 0 16px; /* Jarak kiri-kanan 16px, atas-bawah 0 karena sudah diatur oleh .kartu */
+}
+
+.isi h2 {
+    font-family: 'Outfit', sans-serif; /* Nama keluarga font */
+    font-weight: 700; /* 700 adalah kode untuk Bold */
+    font-size: 22px;
+    line-height: 120%;
+    color: #1F314F;
+    margin: 0;
+}
+
+.isi p {
+    font-family: 'Outfit', sans-serif; 
+    font-weight: 400; /* 400 adalah kode untuk Regular */
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #68778D;
+    margin: 0;
+}
